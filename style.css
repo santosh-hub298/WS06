@@ -1,0 +1,153 @@
+
+/* Workshop 4 Task 1: Semantic Elements */
+
+header {
+    background-color: lightgrey;
+    padding: 20px;
+    text-align: center;
+}
+
+nav ul {
+    list-style-type: none;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+nav a {
+    text-decoration: none;
+    color: blue;
+}
+
+main {
+    padding: 20px;
+}
+
+section {
+    margin-bottom: 30px;
+}
+
+footer {
+    background-color: lightgrey;
+    padding: 15px;
+    text-align: center;
+}
+
+
+/* Workshop 4 Task 2: Grid Layout */
+
+.grid-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-gap: 10px;
+}
+
+.grid-item {
+    background-color: lightgreen;
+    padding: 20px;
+    text-align: center;
+}
+
+
+/* Workshop 4 Task 3: Flexbox Layout */
+
+.flex-container {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.box {
+    background-color: lightblue;
+    padding: 20px;
+    text-align: center;
+}
+
+
+/* Workshop 4 Task 4: Media Queries */
+
+.responsive-box {
+    padding: 20px;
+    text-align: center;
+}
+
+@media (max-width: 600px) {
+    .responsive-box {
+        background-color: lightcoral;
+    }
+}
+
+@media (min-width: 601px) {
+    .responsive-box {
+        background-color: lightseagreen;
+    }
+}
+
+
+/* Workshop 5 Task 1: Responsive Layout */
+
+.responsive-container {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.column {
+    flex: 1;
+    padding: 10px;
+}
+
+@media (max-width: 600px) {
+    .column {
+        flex: 100%;
+    }
+}
+
+
+/* Workshop 5 Task 2: Responsive Image */
+
+.responsive-image {
+    max-width: 100%;
+    height: auto;
+}
+
+
+/* Workshop 5 Task 3: Media Queries */
+
+.media-query-box {
+    padding: 20px;
+    text-align: center;
+}
+
+@media (max-width: 600px) {
+    .media-query-box {
+        background-color: lightcoral;
+    }
+}
+
+@media (min-width: 601px) {
+    .media-query-box {
+        background-color: lightblue;
+    }
+}
+
+
+/* Workshop 5 Task 4: Responsive Navigation Bar */
+
+.responsive-nav .nav-list {
+    display: flex;
+    list-style: none;
+}
+
+.responsive-nav .menu-toggle {
+    display: none;
+}
+
+@media (max-width: 600px) {
+    .responsive-nav .nav-list {
+        display: none;
+    }
+
+    .responsive-nav .menu-toggle {
+        display: block;
+    }
+}
